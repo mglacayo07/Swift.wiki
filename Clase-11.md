@@ -249,4 +249,6 @@ print(pares, pares.count)
 print("El arreglo esta vacio?: \(pares.isEmpty)")
 pares.removeAll()
 print("El arreglo esta vacio?: \(pares.isEmpty)")
-<pre>
+</pre>
+
+Más información creada por [crashbit](https://github.com/crashbit) en [https://www.craft.do/s/juw1DKi5obImiz](https://www.craft.do/s/juw1DKi5obImiz)
