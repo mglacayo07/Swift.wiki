@@ -146,13 +146,10 @@ func valida(_ nombreParametro: String?) -> String{
 }
 </pre>
 
-9. Colecciones
-
-Array - Es un conjunto de datos del mismo tipo de dato<br>
+9. **Array**
+Es un conjunto de datos del mismo tipo de dato<br>
 Se puede declarar de distintas formas un array
 <pre>
-// Arrays
-
 let primos: Array<Int>
 
 let primos2: [Int]
@@ -168,4 +165,10 @@ for item in primosNombres{
   print(saluda(nombre: item))
 }
 
+//Esta funcion espera un array
+func saluda2(nombre: [String]) -> String{
+    return "Hola \(nombre[0])"
+}
+
+print(saluda2(nombre: primosNombres))
 </pre>
