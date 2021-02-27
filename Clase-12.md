@@ -473,7 +473,7 @@ print(premioGrandote) // Yo soy un premio grandote por que tuve una rubrica de 1
 </pre>
 
 ### Structs
-Las estructuras son tipos de dato por valor 
+Las estructuras son tipos de dato por valor <br>
 ![https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png](https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png)
 <pre>
 struct Animal: CustomStringConvertible{
