@@ -472,8 +472,35 @@ let premioGrandote = Premio2.grandote(.Excelente)
 print(premioGrandote) // Yo soy un premio grandote por que tuve una rubrica de 11
 </pre>
 
+### Structs
+Las estructuras son tipos de dato por valor 
+![https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png](https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png)
+<pre>
+struct Animal: CustomStringConvertible{
+    var nombre: String
+    var edad: Int = 0
+    var description: String{
+        var mensaje = "Yo me llamo \(self.nombre)"
+        if self.edad > 0 {
+            mensaje = mensaje + " y tengo \(self.edad) años"
+        }
+        print(mensaje)
+        return mensaje
+    }
+    
+    init(nombre: String) {
+        self.nombre = nombre
+    }
+    
+    init(nombre: String, edad: Int){
+        self.nombre = nombre
+        self.edad = edad
+    }
+}
 
+let perro = Animal(nombre: "Firulais")
+let gato = Animal(nombre: "Neko",edad: 2)
 
-
+</pre>
 
 
