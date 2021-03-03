@@ -82,4 +82,4 @@ App Icons and Launch Images<br>
 App Icons Source - los iconos de la app<br>
 Launch Screen File - la pantalla de inicio 
 
-### APP DEL DIA: [Proyecto1](https://github.com/mglacayo07/Proyecto1)
+### APP DEL DIA: [Proyecto2](https://github.com/mglacayo07/Proyecto2)
