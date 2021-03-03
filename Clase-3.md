@@ -25,7 +25,7 @@ Archivo XIB    archivo de interface builder
 
 Apple Teacher -- buscar eso en internet
 
-### APP del día: [Proyecto2](https://github.com/mglacayo07/Proyecto2)
+### APP del día: [Proyecto3](https://github.com/mglacayo07/Proyecto3)
 * Cambiar de ventana por Seguer
 * Cambiar de ventana por Seguer con código
 * Cambiar de ventana sin seguer programaticamente
