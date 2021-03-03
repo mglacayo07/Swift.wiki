@@ -68,3 +68,5 @@ Si se usan clases hay que poner `let` ya que no va a cambiar la dirección de me
 Las clases generan leak memory si no se libera la memoria<br>
 `Enum` - Tipos enumerados<br>
 weak, strong, unowed   ARC automatic reference count
+
+### APP DEL DIA: [Proyecto1](https://github.com/mglacayo07/Proyecto1)
