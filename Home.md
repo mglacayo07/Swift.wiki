@@ -3,7 +3,7 @@
 Clase 1 [[aquí](https://github.com/dwimLacayo/swift/wiki/Clase-1)] Introducción a Xcode <br> 
 Clase 2 [[aquí](https://github.com/dwimLacayo/swift/wiki/Clase-2)] Configurar proyecto en Xcode <br>
 Clase 3 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-3)] <br>
-Clase 4 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-4)]<br>
+Clase 4 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-4)] Tablas<br>
 
 Clase 11 [[aquí](https://github.com/dwimLacayo/swift/wiki/Clase-11)] Repaso SWIFT <br>
 Clase 12 [[aquí](https://github.com/mglacay0/swift/wiki/Clase-12)] Colecciones (Array,Tuplas,Diccionarios,Sets, Enum, Struct) <br>
