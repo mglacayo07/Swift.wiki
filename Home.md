@@ -7,3 +7,4 @@ Clase 4 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-4)] Tablas<br>
 
 Clase 11 [[aquí](https://github.com/dwimLacayo/swift/wiki/Clase-11)] Repaso SWIFT <br>
 Clase 12 [[aquí](https://github.com/mglacay0/swift/wiki/Clase-12)] Colecciones (Array,Tuplas,Diccionarios,Sets, Enum, Struct) <br>
+Clase 13 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-13)] Funciones, Estructuras y Clases <br>
