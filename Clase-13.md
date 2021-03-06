@@ -117,5 +117,5 @@ EJERCICIO solución [ejercicio_clase13.playground](https://github.com/mglacayo07
 3. Usar .map
 4. imprime si es par y otro que imprime los nones
 
-### CLASES
-Apuntamos a una dirección de memoria
+### STRUCT
+
