@@ -117,5 +117,37 @@ EJERCICIO solución [ejercicio_clase13.playground](https://github.com/mglacayo07
 3. Usar .map
 4. imprime si es par y otro que imprime los nones
 
-### STRUCT
+### STRUCT [api.playground](https://github.com/mglacayo07/swift/tree/main/clases/Clase%2013/api.playground)<br>
+Ejemplo de una api de StarWars que trae los nombres de los personajes desde la página [https://swapi.dev/](https://swapi.dev/)
+<pre>
+struct StarWarsPeople: Codable{
+  var name: String
+}
 
+struct Results: Codable{
+    var results: [StarWarsPeople]
+    var count: Int
+}
+import Foundation
+
+let url = URL(string: "https://swapi.dev/api/people/")!
+
+URLSession.shared.dataTask(with: url) { (data, response, error) in
+    if let error = error{
+        print("Error",error)
+    }else{
+       if let data = data{
+            do{
+                let jsonDecoder = JSONDecoder()
+                let parsedJSON = try jsonDecoder.decode(Results.self, from: data)
+                print(parsedJSON.count)
+                for person in parsedJSON.results{
+                    print(person.name)
+                }
+            }catch{
+                print("error")
+            }
+        }        
+    }
+}.resume()
+</pre>
