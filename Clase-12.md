@@ -1,5 +1,5 @@
 # Colecciones
-
+[colecciones.playground](https://github.com/mglacayo07/swift/tree/main/clases/Clase%2012/colecciones.playground)
 <pre>
 let nombreAnimes = ["One Piece","Dragon Ball","Naruto","Sworth Art Online","Shingeki no Kiogin"]
 
@@ -35,7 +35,7 @@ for (index,anime) in nombreAnimes.enumerated(){ //aqui se hace una tupla
 }
 </pre>
 
-### Tuplas
+### Tuplas 
 Es un conjunto de valor con diferentes tipos<br>
 La tupla nos da el valor (Int, String)
 
@@ -60,7 +60,7 @@ print(malaDataUno+malaDataDos, malaDataTres)
 
 </pre>
 
-### Diccionarios
+### Diccionarios [diccionarios.playground](https://github.com/mglacayo07/swift/tree/main/clases/Clase%2012/diccionarios.playground)
 <String,Int>
 <pre>
 // Diccionarios
@@ -155,7 +155,7 @@ print(primos, nones, intersection)
 let diferencia = primos.subtracting(nones)
 print(primos, nones, diferencia)
 </pre>
-### Enumeraciones
+### Enumeraciones [enumeraciones.playground](https://github.com/mglacayo07/swift/tree/main/clases/Clase%2012/enumeraciones.playground)
 Nos permiten poder crear instancias para hacer referencias de mejor forma.
 Las practicas del buen programador nos dicen que los enum deben comenzar con mayusculas
 <pre>
@@ -472,7 +472,7 @@ let premioGrandote = Premio2.grandote(.Excelente)
 print(premioGrandote) // Yo soy un premio grandote por que tuve una rubrica de 11
 </pre>
 
-### Structs
+### Structs [struct.playground](https://github.com/mglacayo07/swift/tree/main/clases/Clase%2012/struct.playground)
 Las estructuras son tipos de dato por valor <br>
 ![https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png](https://github.com/mglacay0/swift/blob/main/clases/Clase%2012/struct.png)
 <pre>
