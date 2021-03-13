@@ -191,7 +191,51 @@ extension ViewController: UICollectionViewDelegate{
 </pre>
 **Paso 19.** Ejecutamos nuestra app y deben pintarse 3 cuadritos<br>
 ![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/10%20cuadritos.png)<br>
-**Paso 20.** 
-**Paso 21.** 
-**Paso 21.** 
-**Paso 21.** 
+**Paso 20.** Hacemos un nuevo archivo de Cocoa Touch imageCollectionViewCell abilitando el XIB file<br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/11%20crear%20clase.png)
+**Paso 21.** Agregamos el identifier `imageCellXIB` a nuestra celda en el archivo XIB 
+**Paso 22.** Agregamos un label a la celda para verificar que se estará mostrando
+**Paso 23.** Agregamos la celda a nuestro ViewController.swif
+<pre>
+.
+.
+.
+
+class ViewController: UIViewController{
+.
+.
+.
+    @IBOutlet var collection: UICollectionView!
+.
+.
+.
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        let nib = UINib.init(nibName: "imageCollectionViewCell", bundle: nil)
+        collection.register(nib, forCellWithReuseIdentifier: "imageCellXIB")
+        downloadImageFirebase()
+    }
+.
+.
+.
+}
+
+.
+.
+.
+extension ViewController: UICollectionViewDataSource{
+    func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
+        return 3
+    }
+    
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "imageCellXIB", for: indexPath) as! imageCollectionViewCell
+        cell.backgroundColor = .purple
+        
+        return cell
+    }
+    
+}
+</pre>
+**Paso 24.** Ejecutamos la app<br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/12%20ejecutar.png) 
