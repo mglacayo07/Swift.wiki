@@ -1,1 +1,169 @@
-a
+**Paso 1.** Crear nueva app en xcode<br>
+**Paso 2.** Crear nuestros pods<br>
+<pre>
+  pod 'Firebase/Storage'
+  pod 'FirebaseUI/Storage'
+</pre>
+**Paso 3.** Abrimos nuestro archivo .xcworkspace<br>
+**Paso 4.** Ir a nuestro proyecto de Firebase a la ventana de Storage->Rules cambiar el código por `if true`<br><br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/2%20Rules.png)<br>
+**Paso 5.** Creamos una nueva app en Firebase y ponemos nuestro archivo de GoogleService-Info.plist en nuestro archivo<br>
+**Paso 6.** Ejecutamos nuestra app para verificar que todo este en orden<br>
+**Paso 7.** Agregamos a nuestro Main.storyboard un imageView y un button<br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/3%20image%20button.png)<br>
+**Paso 8.** Conectamos nuestra imagen y la acción del botón con el controlador<br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/4%20vistacontrolador.png)<br>
+**Paso 9.** Agregamos el código a nuestro botón<br>
+<pre>
+import UIKit
+
+class ViewController: UIViewController{
+
+    @IBOutlet var userImageView: UIImageView!
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+    
+    @IBAction func uploadImage(_ sender: UIButton){
+        let userImagePicker = UIImagePickerController() //Abre una vista que permite elegir algun elemento de las fotos
+        
+        //Implementamos los métodos del controlador
+        userImagePicker.delegate = self //Los métodos que vayamos a desarrollar los manejara el ViewController
+        userImagePicker.sourceType = .photoLibrary //Cual va a ser mi fuente
+        userImagePicker.mediaTypes = ["public.image"] //Arreglo de cadenas de los posibles medios a escoger
+        present(userImagePicker, animated: true, completion: nil)
+    }
+}
+
+extension ViewController: UIImagePickerControllerDelegate{
+    
+}
+
+extension ViewController: UINavigationControllerDelegate{
+    
+}
+</pre>
+**Paso 10.** Ejecutamos nuestra app<br> 
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/5%20ejecucion1.png)<br> 
+**Paso 10.** Agregamos el código en nuestra extension ViewController: UIImagePickerControllerDelegate<br> 
+<pre>
+import UIKit
+
+class ViewController: UIViewController{
+
+    @IBOutlet var userImageView: UIImageView!
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+    
+    @IBAction func uploadImage(_ sender: UIButton){
+        let userImagePicker = UIImagePickerController() //Abre una vista que permite elegir algun elemento de las fotos
+        
+        //Implementamos los metodos del controlador
+        userImagePicker.delegate = self //Los metodos que vayamos a desarrollar los manejara el ViewController
+        userImagePicker.sourceType = .photoLibrary //Cual va a ser mi fuente
+        userImagePicker.mediaTypes = ["public.image"] //Arreglo de cadenas de los posibles medios a escoger
+        present(userImagePicker, animated: true, completion: nil)
+    }
+    
+    func uploadImageFirebase(imageData: Data){
+        
+    }
+}
+
+extension ViewController: UIImagePickerControllerDelegate{
+    func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey : Any]) {
+        if let userImage = info[UIImagePickerController.InfoKey.originalImage] as? UIImage, let optimizedImageData = userImage.jpegData(compressionQuality: 0.6){
+            uploadImageFirebase(imageData: optimizedImageData)
+        }
+        picker.dismiss(animated: true, completion: nil)
+        //optimizedImageData de la imagen que acabo de escoger vamos a comprimirla a la calidad del 60%
+    }
+}
+
+extension ViewController: UINavigationControllerDelegate{
+    
+}
+</pre>
+**Paso 11.** Creamos nuestra variable para conexión a la base de datos y completamos la funcion para subir la imagen<br> 
+<pre>
+
+import Firebase
+import CoreServices
+import FirebaseUI
+.
+.
+.
+class ViewController: UIViewController{
+
+    @IBOutlet var userImageView: UIImageView!
+    
+    let storage = Storage.storage()
+.
+.
+.
+    func uploadImageFirebase(imageData: Data){
+        let storageRef = storage.reference()
+        let imageRef = storageRef.child("images").child("profile").child("userProfile.jpg")
+        
+        //Le decimos que tipo de información queremos subir
+        let uploadMetaData = StorageMetadata()
+        uploadMetaData.contentType = "image/jpeg"
+        
+        //MEtodo para subir la información
+        imageRef.putData(imageData,metadata: uploadMetaData){
+            (metadata,error) in
+            if let error = error{
+                print("Error \(error.localizedDescription) ")
+            }else{
+                print("Image metadata: \(String(describing: metadata))")
+            }
+        }
+    }
+.
+.
+.
+}
+</pre>
+**Paso 12.** Ejecutamos la app para subir una imagen, sin embargo solo veremos en la consola como subio<br> 
+**Paso 13.** Creamos la función para descargar el archivo y ponerlo en el imageView. Tambien definimos un placeholder en caso de que no encuentre la imagen<br> 
+<pre>
+class ViewController: UIViewController{
+.
+.
+.
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+        downloadImageFirebase()
+    }
+
+.
+.
+.
+
+    func downloadImageFirebase(){
+        let storageRef = storage.reference()
+        let imageDowmloadRef = storageRef.child("images/profile/userProfile.jpg")
+        let placeHolderImage = UIImage(named: "notfound")
+        
+        userImageView.sd_setImage(with: imageDowmloadRef,placeholderImage: placeHolderImage)
+        
+        imageDowmloadRef.downloadURL { (url, error) in
+            if let error=error{
+                print("Error \(error.localizedDescription) ")
+            }else{
+                print("URL: \(String(describing: url))")
+            }
+        }
+    }
+}
+</pre>
+**Paso 14.** 
+**Paso 13.** 
+**Paso 13.** 
