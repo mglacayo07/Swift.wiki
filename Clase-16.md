@@ -130,7 +130,8 @@ class ViewController: UIViewController{
 }
 </pre>
 **Paso 12.** Ejecutamos la app para subir una imagen, sin embargo solo veremos en la consola como subio<br> 
-**Paso 13.** Creamos la función para descargar el archivo y ponerlo en el imageView. Tambien definimos un placeholder en caso de que no encuentre la imagen<br> 
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/7%20subioimagen.png)<br> 
+**Paso 13.** Creamos la función para descargar el archivo y ponerlo en el imageView. Tambien definimos una imagen para el [placeholder](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/notfound.jpeg) en caso de que no encuentre la imagen<br> 
 <pre>
 class ViewController: UIViewController{
 .
@@ -164,6 +165,7 @@ class ViewController: UIViewController{
     }
 }
 </pre>
-**Paso 14.** 
-**Paso 13.** 
-**Paso 13.** 
+**Paso 14.** Ejecutamos la app <br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/8%20ejecutar%202.png)![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/9%20ejecutar%202b.png)<br>
+**Paso 15.** 
+**Paso 16.** 
