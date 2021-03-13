@@ -167,5 +167,31 @@ class ViewController: UIViewController{
 </pre>
 **Paso 14.** Ejecutamos la app <br>
 ![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/8%20ejecutar%202.png)![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/9%20ejecutar%202b.png)<br>
-**Paso 15.** 
-**Paso 16.** 
+**Paso 15.**  Agregamos un collectionView en nuestro Main.storyboard<br>
+**Paso 16.**  Agregamos un identifier a nuestra celda del collectionView<br>
+**Paso 17.**  Agregamos el dataSource y el delegate a nuestro ViewController.swift<br>
+**Paso 18.**  Agregamos un extension a nuestro ViewController.swift
+<pre>
+extension ViewController: UICollectionViewDataSource{
+    func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
+        return 3
+    }
+    
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "celda", for: indexPath)
+        cell.backgroundColor = .purple
+        return cell
+    }
+    
+}
+
+extension ViewController: UICollectionViewDelegate{
+    
+}
+</pre>
+**Paso 19.** Ejecutamos nuestra app y deben pintarse 3 cuadritos<br>
+![](https://github.com/mglacayo07/swift/blob/main/imagenes/Clase%2016/10%20cuadritos.png)<br>
+**Paso 20.** 
+**Paso 21.** 
+**Paso 21.** 
+**Paso 21.** 
