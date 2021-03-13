@@ -10,3 +10,4 @@ Clase 12 [[aquí](https://github.com/mglacay0/swift/wiki/Clase-12)] Colecciones 
 Clase 13 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-13)] Funciones, Estructuras y Clases <br>
 Clase 14 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-14)] Login con FireBase<br>
 Clase 15 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-15)] Enviar y recibir datos con FireBase<br>
+Clase 16 [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-16)]
