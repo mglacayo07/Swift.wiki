@@ -14,4 +14,4 @@
 
 # Code
 
-* Hide Navigation Button Item [[aquí](https://github.com/mglacayo07/swift/wiki/Clase-16)] https://github.com/mglacayo07/Swift/wiki/Hide-Navigation-Button-Item
+* Hide Navigation Button Item [[aquí](https://github.com/mglacayo07/Swift/wiki/Hide-Navigation-Button-Item)] 
